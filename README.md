@@ -77,7 +77,3 @@ The server stores and relays:
 
 The server never decrypts message content.
 
-
-## Frontend
-
-The React test client is embedded into Spring Boot static resources for the combined build. Source lives in `frontend-src/`.
