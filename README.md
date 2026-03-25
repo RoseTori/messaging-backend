@@ -12,18 +12,6 @@
 - Flyway
 - OpenAPI
 
-## Production-oriented improvements included
-
-- broker-backed fan-out with RabbitMQ
-- Redis-backed session-aware presence
-- monotonic delivery and read receipts
-- idempotent client message IDs
-- direct-chat deduplication
-- block and unblock APIs
-- Redis rate limiting for auth and messaging
-- Dockerfile and docker-compose
-- environment-driven configuration
-
 ## Run with Docker Compose
 
 ```bash
